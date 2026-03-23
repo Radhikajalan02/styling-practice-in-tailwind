@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+/* watch pedrotech tailwind oneshot on YT after completeing this  */
+/* utilities layer me we make some classes that we are going to use multiple times in this project */
+@layer utilities {
+  .animate-in{
+    animation-fill-mode:both;
+  }
+  .slide-in-from-top{
+    animation-name:slideInFromTop;
+  }
+  .duration-300{
+    animation-duration:300ms
+  
+  }
+  .duration-200{
+    animation-duration:200ms
+  
+  }
+}
+@keyframes slide-in-from-top{
+  from{
+    opacity: 0;
+    tranform: translateY(-1rem);
+  }
+  to{
+    opacity: 1;
+    tranform: translateY(0)
+  }
+}
